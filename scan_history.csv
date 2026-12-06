@@ -1,0 +1,3 @@
+Scanned at,URL,Score,Verdict,Rules triggered,Top reason,All reasons,Scheme,Host,Registered domain,HTTPS,URL length,Source
+2026-12-06 14:56:57,https://paypa1.com/signin?verify=account,73,Likely phishing,2,Look-alike of known brand,Look-alike of known brand; Phishing keywords,https,paypa1.com,paypa1.com,True,40,Single
+2026-12-06 14:56:57,https://paypa1.com/signin?verify=account,73,Likely phishing,2,Look-alike of known brand,Look-alike of known brand; Phishing keywords,https,paypa1.com,paypa1.com,True,40,Single
