@@ -39,11 +39,11 @@ The application performs offline heuristic analysis. It does not open or visit t
 
 | Dashboard | URL Scanner |
 |---|---|
-| `screenshots/dashboard.png` | `screenshots/url-scanner.png` |
+| `"C:\Users\samruddhi\OneDrive\Pictures\Screenshots\phishguarddashboard.png"` | 
 
 | Batch Scan | Scan History |
 |---|---|
-| `screenshots/batch-scan.png` | `screenshots/history.png` |
+| `"C:\Users\samruddhi\OneDrive\Pictures\Screenshots\batchscan1.png"` | `"C:\Users\samruddhi\OneDrive\Pictures\Screenshots\batchscan2.png"` |
 
 ## 🛠️ Technology Stack
 
